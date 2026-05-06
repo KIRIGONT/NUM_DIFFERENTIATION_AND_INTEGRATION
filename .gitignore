@@ -11,3 +11,7 @@ desktop.ini
 # Large data or log files
 *.log
 *.mat
+
+# Added for photo generated
+*.png
+*.csv
