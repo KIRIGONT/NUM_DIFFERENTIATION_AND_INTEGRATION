@@ -1,0 +1,13 @@
+# MATLAB/Octave auto-generated files
+*.asv
+*.m~
+*.slxc
+*.mex*
+
+# Desktop folder settings
+Thumbs.db
+desktop.ini
+
+# Large data or log files
+*.log
+*.mat
